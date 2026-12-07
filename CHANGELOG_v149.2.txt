@@ -1,0 +1,18 @@
+BitAnime.pro WebView — v149.2 (Build 174)
+
+Trailer hub update
+- Only timestamp-verified anime trailers / PVs from official or verified publishing channels are shown.
+- Video upload time is verified from the individual video metadata endpoint. Search-result dates are not trusted.
+- Dhaka time-zone filters: Today, Yesterday, 2 Days, and 3 Days.
+- Videos older than the last 3 Dhaka calendar days are excluded.
+- Undated, unverified, non-trailer, viral opening/ending, and hardcoded fallback videos are excluded.
+- Empty days show a no-new-trailers message instead of filling the list with old videos.
+- Refresh runs periodically while the page is visible.
+
+Data provider
+- Public Invidious API instances are used without an API key. Availability depends on public instance/CORS connectivity. If all instances are unavailable, the app displays a connection message and does not show stale videos.
+
+QA
+- All 15 inline JavaScript blocks pass Node.js syntax validation.
+- manifest.json and posters.manifest.json parse successfully.
+- This is a website bundle; APK/runtime testing has not been performed in this environment.
